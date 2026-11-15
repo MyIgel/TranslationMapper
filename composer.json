@@ -4,6 +4,7 @@
   "description": "Replaces Engelsystem texts",
   "version": "0.3.0",
   "license": "LGPL-2.0-or-later",
+  "homepage": "https://github.com/MyIgel/TranslationMapper",
   "authors": [
     {
       "name": "Igor Scheller",
