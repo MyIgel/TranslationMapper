@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository moved to [codeberg.org/MyIgel/TranslationMapper](https://codeberg.org/MyIgel/TranslationMapper)
+
 # Engelsystem TranslationMapper
 
 Small plugin to rewrite shown texts programmatically.
